@@ -1,0 +1,22 @@
+# Babycares
+
+> Honest baby product picks for US parents — verified ratings and real review counts, no invented prices.
+
+Babycares helps US parents choose what their baby actually needs: diapers, formula, bottles, sleep gear and big-ticket items. Every pick is checked against a real Amazon listing (star rating and review count). Prices are never printed on the site — check the current price on Amazon before buying.
+
+## Pages
+
+- [Home](https://babycares.vercel.app/)
+- [Amazon Baby Registry Checklist (2026)](https://babycares.vercel.app/baby-registry-checklist.html)
+- [About](https://babycares.vercel.app/about.html)
+- [Privacy Policy](https://babycares.vercel.app/privacy.html)
+- [Terms](https://babycares.vercel.app/terms.html)
+- [Disclaimer](https://babycares.vercel.app/disclaimer.html)
+- [Contact](https://babycares.vercel.app/contact.html)
+
+## Notes
+
+- The site currently has no affiliate links. Product names are listed so readers can search for them.
+- Formula guidance always says to ask a pediatrician. No medical advice is given.
+- If a rating could not be verified, the site says so instead of printing a number.
+- Baby gear guidance: check the manufacture date and recall status of car seats, cribs and carriers before use.
